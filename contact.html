@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | CCR Connect</title>
+
+<style>
+:root {
+  --gold: #E8C547;
+  --green: #35C98A;
+  --bg: #101B16;
+  --card: #182720;
+  --white: #F1F2EC;
+  --muted: #AAB7AD;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+header {
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #29372F;
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 13px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+main {
+  max-width: 750px;
+  margin: auto;
+  padding: 65px 7%;
+}
+
+.tag {
+  color: var(--green);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+h1 {
+  color: var(--gold);
+  font-size: 38px;
+  margin: 12px 0;
+}
+
+.intro {
+  color: var(--muted);
+  margin-bottom: 35px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #29372F;
+  padding: 28px;
+  border-radius: 10px;
+}
+
+h2 {
+  color: var(--green);
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.contact-link {
+  display: inline-block;
+  color: var(--gold);
+  text-decoration: none;
+  font-weight: bold;
+  border: 1px solid var(--gold);
+  padding: 10px 18px;
+  border-radius: 5px;
+}
+
+.contact-link:hover {
+  background: var(--gold);
+  color: var(--bg);
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid #29372F;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+footer span {
+  color: var(--gold);
+}
+
+@media (max-width: 500px) {
+  header {
+    padding: 18px 5%;
+  }
+
+  nav a {
+    margin-left: 8px;
+    font-size: 12px;
+  }
+
+  h1 {
+    font-size: 31px;
+  }
+
+  main {
+    padding-top: 45px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">CCR CONNECT.</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="community.html">Community</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <div class="tag">GET IN TOUCH</div>
+
+  <h1>Contact Us</h1>
+
+  <p class="intro">
+    Have a question, suggestion or feedback?
+    We would be happy to hear from you.
+  </p>
+
+  <div class="card">
+    <h2>Connect With Us</h2>
+
+    <p>
+      For general enquiries, suggestions,
+      technical issues or copyright concerns,
+      please contact us through email.
+    </p>
+
+    <a class="contact-link"
+       href="mailto:yeakuba073@gmail.com">
+       Email Us
+    </a>
+  </div>
+</main>
+
+<footer>
+  © 2026 <span>CCR Connect.</span> All rights reserved.
+</footer>
+
+</body>
+</html>
